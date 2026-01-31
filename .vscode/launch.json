@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-WebCryptoApplication<webCrypto>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.mt.webCrypto.WebCryptoApplication",
+      "projectName": "webCrypto",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-WebCryptoApplication<webCrypto>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.mt.webcrypto.WebCryptoApplication",
+      "projectName": "webCrypto",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

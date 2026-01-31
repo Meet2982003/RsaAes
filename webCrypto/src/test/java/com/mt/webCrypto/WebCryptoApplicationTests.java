@@ -1,0 +1,13 @@
+package com.mt.webCrypto;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class WebCryptoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
